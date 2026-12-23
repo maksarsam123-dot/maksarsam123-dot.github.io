@@ -1,0 +1,16 @@
+[
+  {
+    "number": 1,
+    "name": "BLACK EMPIRE",
+    "color": "FF0000",
+    "status": 0,
+    "recommend": true,
+    "new": false,
+    "ed": false,
+    "ip": "188.127.241.74",
+    "port": 1554,
+    "id": 1,
+    "online": 0,
+    "maxonline": 1000
+  }
+]
